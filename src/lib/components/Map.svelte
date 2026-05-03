@@ -8,12 +8,27 @@
 	let map: maplibregl.Map | null = null;
 
 	onMount(async () => {
+		// UP Diliman Bounds (approx)
+		const bounds: [number, number, number, number] = [
+			121.053, 14.639, // Southwest
+			121.083, 14.672  // Northeast
+		];
+
 		map = new maplibregl.Map({
 			container: mapContainer,
-			style: 'https://basemaps.cartocdn.com/gl/voyager-gl-style/style.json', // Better style
+			style: 'https://basemaps.cartocdn.com/gl/voyager-gl-style/style.json',
 			center: [121.0685, 14.6538],
-			zoom: 15,
-			antialias: true
+			zoom: 15.5,
+			minZoom: 14.5,
+			maxBounds: bounds
+		});
+
+		// Create a popup for hover, but don't add it yet
+		const popup = new maplibregl.Popup({
+			closeButton: false,
+			closeOnClick: false,
+			className: 'project-hover-popup',
+			offset: 15
 		});
 
 		map.on('load', async () => {
@@ -77,10 +92,26 @@
 				type: 'circle',
 				source: 'projects',
 				paint: {
-					'circle-radius': 8,
-					'circle-color': '#7B1113',
+					'circle-radius': [
+						'interpolate',
+						['linear'],
+						['zoom'],
+						14, 4,
+						18, 12
+					],
+					'circle-color': [
+						'match',
+						['get', 'category'],
+						'Ongoing', '#014421',       // up-forest
+						'Delayed', '#F3AA2C',       // up-gold
+						'For termination', '#7B1113', // up-maroon
+						'Terminated', '#7B1113',    // up-maroon
+						'Completed', '#1e40af',     // blue-800
+						'#64748b'                    // slate-500 (default)
+					],
 					'circle-stroke-width': 2,
-					'circle-stroke-color': '#ffffff'
+					'circle-stroke-color': '#ffffff',
+					'circle-opacity': 0.9
 				}
 			});
 
@@ -125,7 +156,7 @@
 					const coordinates = (feature.geometry as any).coordinates;
 					map!.flyTo({
 						center: coordinates,
-						zoom: 17,
+						zoom: 17.5,
 						speed: 0.8,
 						curve: 1
 					});
@@ -134,14 +165,17 @@
 
 			// Hover effects for buildings
 			map!.on('mousemove', 'building-fills', (e) => {
-				if (e.features!.length > 0) {
-					if (selectedShapeId !== null) {
+				if (e.features && e.features.length > 0) {
+					const featureId = e.features[0].id;
+					if (featureId === undefined) return;
+
+					if (selectedShapeId !== null && selectedShapeId !== featureId) {
 						map!.setFeatureState(
 							{ source: 'shapes', id: selectedShapeId },
 							{ hover: false }
 						);
 					}
-					selectedShapeId = e.features![0].id as number;
+					selectedShapeId = featureId as number;
 					map!.setFeatureState(
 						{ source: 'shapes', id: selectedShapeId },
 						{ hover: true }
@@ -158,12 +192,24 @@
 				}
 			});
 
-			// Change cursor on hover
-			map!.on('mouseenter', 'project-markers', () => {
+			// Change cursor and show popup on marker hover
+			map!.on('mouseenter', 'project-markers', (e) => {
 				map!.getCanvas().style.cursor = 'pointer';
+
+				if (e.features?.length) {
+					const feature = e.features[0];
+					const coordinates = (feature.geometry as any).coordinates.slice();
+					const buildingName = feature.properties.building_name;
+
+					popup.setLngLat(coordinates)
+						.setHTML(`<div class="font-serif text-up-maroon font-bold p-1">${buildingName}</div>`)
+						.addTo(map!);
+				}
 			});
+
 			map!.on('mouseleave', 'project-markers', () => {
 				map!.getCanvas().style.cursor = '';
+				popup.remove();
 			});
 		});
 	});
@@ -185,5 +231,11 @@
 <style>
 	:global(.maplibregl-canvas) {
 		outline: none;
+	}
+	:global(.project-hover-popup .maplibregl-popup-content) {
+		border-radius: 8px;
+		padding: 4px 8px;
+		box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+		border: 1px solid #e2e8f0;
 	}
 </style>

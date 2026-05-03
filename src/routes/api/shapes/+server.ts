@@ -15,6 +15,7 @@ export async function GET() {
         type: 'FeatureCollection',
         features: shapes.map(s => ({
             type: 'Feature',
+            id: s.id,
             geometry: s.geojson,
             properties: {
                 id: s.id,

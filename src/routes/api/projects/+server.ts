@@ -16,6 +16,7 @@ export async function GET() {
         type: 'FeatureCollection',
         features: projects.map(p => ({
             type: 'Feature',
+            id: p.id,
             geometry: {
                 type: 'Point',
                 coordinates: [p.long, p.lat]
