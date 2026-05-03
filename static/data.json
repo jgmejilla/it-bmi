@@ -1,0 +1,1150 @@
+{
+    "icons": [{
+        "category_name": "Ongoing",
+        "icon": "🟢"
+    }, {
+        "category_name": "Awarded",
+        "icon": "🟣"
+    }, {
+        "category_name": "Delayed",
+        "icon": "🟠"
+    }, {
+        "category_name": "Suspended",
+        "icon": "🟥"
+    }, {
+        "category_name": "For termination",
+        "icon": "⭕"
+    }, {
+        "category_name": "Terminated",
+        "icon": "🔴"
+    }, {
+        "category_name": "Completed",
+        "icon": "🔹"
+    }, {
+        "category_name": "No information",
+        "icon": "⚫"
+    }],
+    "markers": [{
+        "category": "⭕",
+        "color": "⭕",
+        "image": "⭕",
+        "lat": "14.65086781",
+        "long": "121.0647376",
+        "metadata": ["Architecture Studio Laboratories Building", "Completion Of Architecture Studio Laboratories Building Phase 2", "", "CT CONSIGNA CONST. CORP.", "P102,658,487.15", "02-May-19", "Dec 28, 2019", "Apr 10, 2021", "85.00%"]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "",
+        "long": "",
+        "metadata": ["CMO Yard", "Design and Build of the Completion of CMO Yard and Workshop Phase 2", "", "Accuracy Builder Enterprise", "P48,540,174.72", "", "", "", ""]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65746632",
+        "long": "121.0701903",
+        "metadata": ["University Computer Center", "Fiber Optic Connectivity Upgrades with Conduits Works", "", "Pronet Systems Integrated Network Solution Inc.", "P16,263,713.00", "26-Sep-2025", "Mar 24, 2026", "", ""]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "14.65678395",
+        "long": "121.0661187",
+        "metadata": ["UP Theater", "Proposed Re-Roofing and Replacement of Wall Cladding of the UP Theater Fly Tower and Miscellaneous Works", "", "Nestor General Engineering and Construction", "P8,249,344.28", "", "", "", ""]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "14.65666308",
+        "long": "121.0665462",
+        "metadata": ["UP Carillon Tower", "One (1) lot Proposed UP Carillon Repackaging", "", "CMCI Construction & Development Corp.", "P4,845,098.00", "", "", "", ""]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "14.65675796",
+        "long": "121.0711284",
+        "metadata": ["National Engineering Center", "Proposed NEC Various Renovation Works: AVR, JICA Room and 4th Floor Hallway Ceiling", "", "KB Konstrak Bilding Solusyons", "P4,146,166.30", "", "", "", ""]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65666527",
+        "long": "121.0639828",
+        "metadata": ["College of Mass Communication", "One (1) Lot Detailed Architectural and Engineering Design (DAED) of the UP College of Mass Communication Archives Building", "", "Arce Bailon Arce Architects", "P4,017,860.00", "19-Sep-2025", "Jan 17, 2026", "", ""]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.6567036",
+        "long": "121.0644759",
+        "metadata": ["College of Mass Communication", "Consulting Services for the Detailed Architectural and Engineering Design Services for the Proposed Renovation of Various Spaces at College of Mass Communication Complex", "", "Oscar R. Ruivivar and Associates", "P3,580,000.00", "02-Sep-2025", "Dec 31, 2025", "", ""]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "14.6527133",
+        "long": "121.064206",
+        "metadata": ["Office of the Campus Architect", "One (1) Lot Proposed Site Development of the Office of the Campus Architect", "", "E.P. Cornejo Construction", "P3,340,110.36", "", "", "", ""]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65225463",
+        "long": "121.0731207",
+        "metadata": ["Alonso Hall, College of Home Economics", "Consulting Services for Detailed Architectural and Engineering Design of Alonso Hall Renovation", "", "Oscar R. Ruivivar and Associates", "P2,588,888.00", "03-Sep-2025", "Jan 1, 2026", "", ""]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "14.65016192",
+        "long": "121.0736109",
+        "metadata": ["Institute of Chemistry", "Institute of Chemistry Teaching Building Frontage and Rear Parking Development", "", "E-Cube Total Source Corporation", "P1,883,175.97", "", "", "", ""]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65166537",
+        "long": "121.0663038",
+        "metadata": ["Office of the University Registrar", "One (1) Lot Detailed Architectural and Engineering Design of the Proposed Office of the University Registrar Extension Building", "", "AC Ong Consulting Inc.", "P1,800,000.00", "03-Oct-2025", "Jan 31, 2026", "", ""]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "14.65734385",
+        "long": "121.070467",
+        "metadata": ["OVCAA-DILC", "One (1) Lot Improvement of the OVCAA-DILC Building Facade", "", "Cruz-Esguerra Construction", "P1,213,778.21", "-----", "", "", ""]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "14.65073154",
+        "long": "121.0690129",
+        "metadata": ["Marine Science Institute", "One (1) Lot Marine Science Institute Algal Lab Renovation", "", "Dastec Construction and Supply", "P656,421.00", "", "", "", ""]
+    }, {
+        "category": "🟣",
+        "color": "🟣",
+        "image": "🟣",
+        "lat": "14.65202653",
+        "long": "121.0704891",
+        "metadata": ["Kamia Residence Hall", "Kamia Residence Hall Restroom Renovation and Miscellaneous Works", "", "E-Cube Total Source Corporation", "P448,239.21", "", "", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64870165",
+        "long": "121.071638",
+        "metadata": ["Institute of Mathematics", "Institute of Mathematics: Faculty Room Extension – FF&E", "", "", "", "", "", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65651083",
+        "long": "121.0696661",
+        "metadata": ["Melchor Hall", "Melchor Hall Dean's Office Renovation - Plumbing Design", "", "", "", "", "", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65201476",
+        "long": "121.0626112",
+        "metadata": ["GyudFood", "UP Diliman Food Park Landscape/ Site Development (Phase 3)", "", "SJAP Construction Corporation", "", "", "May 23, 2023", "Jun 23, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65141003",
+        "long": "121.0689457",
+        "metadata": ["Marine Science Institute", "MSI Annex Building", "", "EM Cuerpo and Aylan Construction & Trading Corp. (Joint Venture)", "P233,487,984.27", "03-Jul-17", "Dec 24, 2018", "May 10, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65255057",
+        "long": "121.0599548",
+        "metadata": ["Diliman Housing Office", "Proposed Design and Construction of University of the Philippines Faculty and Staff Housing, Jacinto Street", "", "C.E PADILLA CONST. , INC.", "P192,635,427.31", "14-Oct-2014", "Apr 12, 2016", "Nov 11, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65202355",
+        "long": "121.0731826",
+        "metadata": ["College of Home Economics", "Design and Build of the Proposed College of Home Economics Complex Phase 1, College of Home Economics (Che-15-024 – D&B)", "", "Accuracy Builder Enterprise", "P145,807,405.02", "19-Apr-16", "Aug 17, 2017", "Sep 12, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "15.19560836",
+        "long": "120.5315749",
+        "metadata": ["UP DEPP", "Proposed Academic Building 1 (Phase 3), Partial Site Development & Completion Of Multi-Purpose Building, U.P. Pampanga", "", "Accuracy Builder Enterprise", "P72,983,311.55", "25-Jul-13", "Jul 25, 2014", "Aug 17, 2017", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65739245",
+        "long": "121.0710149",
+        "metadata": ["IEME Building", "Proposed Industrial Engineering and Mechanical Engineering (IEME) Building Phase 2, Magsaysay Avenue", "", "New TBP Construction and Development Corporation", "P70,102,074.85", "19-Apr-16", "Apr 19, 2017", "Jul 30, 2018", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64853148",
+        "long": "121.0682819",
+        "metadata": ["Eng'g Library Learning Commons", "Design And Build of the Proposed College of Engineering Library Learning Commons, Engineering Complex", "", "R.R. ENCABO CONSTRUCTORS INC.", "P59,997,693.42", "23-May-2016", "May 18, 2017", "Jul 2, 2019", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65728788",
+        "long": "121.0617545",
+        "metadata": ["SOLAIR", "Design and Build for the Proposed Repairs & Improvement of Solair Building", "", "New TBP Construction and Development Corporation", "P49,704,484.06", "09-Mar-18", "Jul 7, 2019", "Oct 9, 2020", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.6527862",
+        "long": "121.0711978",
+        "metadata": ["SLIS", "Construction of Library and Information Sciences Building Phase 2", "", "SJAP Construction Corporation", "P48,256,533.08", "24-Aug-2023", "May 29, 2024", "Sep 17, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65277204",
+        "long": "121.0704426",
+        "metadata": ["Palma Hall", "Renovation of Palma Hall Pavillion IV", "", "ACS Development and Property Managers Inc.", "P37,139,178.77", "12-Apr-2019", "Oct 9, 2019", "Sep 7, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65493855",
+        "long": "121.0657429",
+        "metadata": ["University Amphitheater", "One (1) Lot Rehabilitation of Quezon Hall Amphitheater", "", "TRILEX BUILDERS AND CONSTRUCTION SUPPLY INC.", "P37,009,676.99", "11-Apr-2024", "Jun 10, 2024", "Jun 30, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "15.19482461",
+        "long": "120.5316344",
+        "metadata": ["UP DEPP", "Site Development, Covered Court, Shower/Locker Rooms & Multipurpose Building", "", "R.M. MALLARI BUILDERS & ENTERPRISES", "P35,584,050.77", "07-May-19", "Dec 3, 2019", "Jan 31, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65948736",
+        "long": "121.0659091",
+        "metadata": ["Football Stadium", "Football Stadium, Phase 2, UP Diliman, Quezon City", "", "R.E. ORLINA", "P29,849,347.44", "14-Jul-2023", "Mar 16, 2024", "May 26, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.6534384",
+        "long": "121.0698361",
+        "metadata": ["Palma Hall", "Rehabilitation, Repair & Modernization Of Classrooms At Palma Hall Complex", "", "Jesus Asuncion Builders", "P15,994,005.87", "20-Feb-20", "Aug 18, 2020", "Mar 14, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65679673",
+        "long": "121.0660622",
+        "metadata": ["University Theater", "Rehabilitation of the University Theater Phase 1", "", "Reygem Builders", "P14,796,419.07", "14-May-19", "Jan 9, 2020", "Apr 23, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64979162",
+        "long": "121.0715658",
+        "metadata": ["National Science Complex", "Infrastructure and Construction Project for the Repainting of CS Building Facade in National Science Complex (IM, NIGS, IESM, Student Center) Package 3", "", "Nikki's Multi Concepts and Construction Services Inc.", "P11,493,684.65", "14-Oct-2024", "Feb 10, 2025", "May 16, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65480512",
+        "long": "121.065047",
+        "metadata": ["HRDO", "One (1) Lot HRDO Renovation", "", "J2M Builders", "P10,391,727.50", "15-Apr-2024", "Dec 11, 2024", "May 11, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64989904",
+        "long": "121.0714707",
+        "metadata": ["National Science Complex", "One (1) Lot Infrastructure and Construction Project for the Repainting of the College Of Science Building Facade in the National Science Complex  (Package 1 - IB, NIMBB, NIP)", "", "MDEC Corporation", "P9,670,495.58", "28-Jun-2024", "Oct 25, 2024", "Feb 8, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64961279",
+        "long": "121.0715295",
+        "metadata": ["National Science Complex", "Infrastructure and Construction Project for the Repainting of CS Building Facade in National Science Complex (MSI, NSRI, CSLIB, CSRC, CSADMIN) Package 4", "", "KB Konstrak Bilding Solusyons", "P9,598,199.55", "23-Oct-2024", "Feb 19, 2025", "May 5, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64977793",
+        "long": "121.0715845",
+        "metadata": ["National Science Complex", "One (1) Lot Repainting of the College of Science Building Facade in the National Science Complex", "", "Reygem Builders", "P9,558,966.73", "10-Jul-2024", "Nov 6, 2024", "Aug 15, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65315059",
+        "long": "121.0690492",
+        "metadata": ["Pilar Herrera Hall", "Renovation of Pilar Herrera Memorial Hall", "", "A.E. CENTENO CONSTRUCTION", "P9,519,780.47", "13-Jan-2020", "Sep 9, 2020", "Sep 15, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65703331",
+        "long": "121.0652972",
+        "metadata": ["UP College of Music Offices", "One (1) Lot Renovation of up College of Music Offices and Addition of Practice Rooms", "", "Goyo and Marnie Construction Services", "P6,991,224.66", "12-Apr-2024", "Sep 8, 2024", "Dec 7, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65792313",
+        "long": "121.0691763",
+        "metadata": ["Yakal Residence Hall", "Yakal Residence Hall Insect Screen", "", "Goyo and Marnie Construction Services", "P6,991,224.66", "12-Apr-2024", "Sep 8, 2024", "Dec 7, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65855277",
+        "long": "121.0649597",
+        "metadata": ["Ylanan St.", "Parking Development & Relocation of Service Entrance", "", "PGM Construction and Plumbing Services", "P6,913,355.57", "13-Dec-21", "Jul 26, 2022", "Sep 14, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.6571761410815,",
+        "long": "121.0637583",
+        "metadata": ["College of Social Work and Community Development", "Proposed Renovation of Cswcd Complex Phase 2", "", "Reygem Builders", "P6,284,352.87", "08/10/2020", "Apr 8, 2021", "Sep 12, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65530196",
+        "long": "121.0734406",
+        "metadata": ["College of Business Administration", "Proposed Electrical System Upgrade for Virata School of Business", "", "PGM Construction and Plumbing Services", "P5,898,887.03", "11-Mar-21", "Sep 11, 2021", "Aug 13, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65658218",
+        "long": "121.0710633",
+        "metadata": ["National Engineering Center", "One (1) Lot NEC Restroom Renovation", "", "KB Konstrak Bilding Solusyons", "P5,376,093.80", "24-Jun-2024", "Oct 22, 2024", "May 25, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65077017859402,",
+        "long": "121.0716251",
+        "metadata": ["National Institute of Molecular Biology and Biotechnology", "Proposed Repainting And Replacement of Ceiling and Chilled Water Insulation for NIMBB", "", "J2M Builders", "P5,300,000.00", "07-Mar-2024", "Apr 22, 2024", "Jul 17, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65195255",
+        "long": "121.0732884",
+        "metadata": ["College of Home Economics", "Proposed Upgrading of Electrical System for the College of Home Economics", "", "PGM Construction and Plumbing Services", "P5,039,976.09", "Oct. 5, 2021", "Feb 2, 2022", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65730466",
+        "long": "121.0636347",
+        "metadata": ["College of Social Work and Community Development", "One (1) Lot Renovation of Project Eat-Up (CSWCD)", "", "Wilfredo M. David Builders & Construction", "P4,952,499.69", "21-Jun-23", "Oct 19, 2023", "Jan 19, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "15.195489498144283",
+        "long": "120.53181303235887",
+        "metadata": ["UP DEPP", "Proposed Renovation Of Classroom Building", "", "R.M. MALLARI BUILDERS & ENTERPRISES", "P4,931,192.42", "21-May-19", "Nov 17, 2019", "Jan 16, 2020", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64927416",
+        "long": "121.0683709",
+        "metadata": ["EEEI Complex", "Proposed Supplementary Works on the UPD Microsatellite Research and Instructional Facility", "", "E.P. Cornejo Construction", "P4,901,753.11", "15-Feb-21", "Oct 13, 2021", "May 15, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65219283",
+        "long": "121.0737532",
+        "metadata": ["College of Home Economics", "One (1) Lot UPCDC Observation Decks and Walkways and Various Works", "", "Reygem Builders", "P4,776,848.72", "13-May-2024", "Aug 10, 2024", "Nov 18, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.6506619",
+        "long": "121.0690575",
+        "metadata": ["Marine Science Institute", "One (1) Lot Renovation, Supply and Installation of Class 100–10,000 Cleanroom at UP MSI", "", "Nupon Technology Phils. Corp & H.S. Acorda Mechanical Electricals Maintenance Services (Joint Venture)", "P4,715,505.25", "08-Feb-23", "Jul 8, 2023", "Oct 4, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64853581",
+        "long": "121.0715373",
+        "metadata": ["Institute of Mathematics", "Proposed Miscellaneous Works at Mathematics Building 1 and Annex Building, National Science Complex", "", "R.D. Mandanas Construction", "P4,222,784.99", "02-Mar-22", "Sep 26, 2022", "Feb 26, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65518997",
+        "long": "121.0734566",
+        "metadata": ["College of Business Administration", "Water System Repiping and Rehabilitation of Toilets at UP Cesar E.A. Virata School of Business", "", "Reygem Builders", "P4,168,577.92", "08-Oct-20", "Mar 8, 2021", "Sep 12, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65264774",
+        "long": "121.0636974",
+        "metadata": ["Albert Hall, School of Archaeology", "One (1) Lot Repair and Replacement of Electrical System for Albert Hall", "", "GEGA ENGINEERING AND CONSTRUCTION", "P3,498,153.51", "10-Jun-2024", "Oct 7, 2024", "Nov 26, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65082091",
+        "long": "121.0731562",
+        "metadata": ["Institute of Chemistry", "Proposed Waterproofing of Institute of Chemistry Research & Academic Building & Other Miscellaneous Works", "", "ACS Development and Property Managers Inc.", "P3,401,808.40", "06-May-19", "Aug 4, 2019", "Dec 19, 2019", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65081491",
+        "long": "121.0731531",
+        "metadata": ["Institute of Chemistry", "One (1) Lot Replacement and Installation of Ul-Listed Fire Detection & Alarm System for the Institute of Chemistry Research & Teaching Building", "", "Red Flame Enterprises", "P3,350,000.00", "Dec 17, 2024", "Mar 17, 2025", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.648624312963614,",
+        "long": "121.0686217",
+        "metadata": ["Alumni Engineers Centennial Hall", "One (1) Lot UP Alumni Engineers Centennial Hall, Roof Deck and Exterior Wall Waterproofing and Re-Roofing", "", "Goyo and Marnie Construction Services", "P3,274,529.66", "12-Apr-2024", "Jul 11, 2024", "Oct 30, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65511861",
+        "long": "121.0730633",
+        "metadata": ["Academic Oval", "Proposed Painting of the UP Academic Oval Bike and Pedestrian Lanes", "", "EMQ Design and Construction", "P3,138,454.48", "22-Feb-21", "Apr 22, 2021", "Aug 24, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "15.195360214508852",
+        "long": "120.5314717342612",
+        "metadata": ["UP DEPP", "One (1) Lot Renovation Works For The Academic Building", "", "Reygem Builders", "P2,999,923.66", "28-Nov-22", "Mar 28, 2023", "Jun 27, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64614455",
+        "long": "121.0690743",
+        "metadata": ["Balay Tsanselor", "Balay Tsanselor Gazebo", "", "EMQ Design and Construction", "P2,953,277.94", "08-Oct-19", "Feb 5, 2020", "Jul 22, 2020", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65630258",
+        "long": "121.0711362",
+        "metadata": ["National Engineering Center", "National Engineering Center Parking Development", "", "PGM Construction and Plumbing Services", "P2,593,392.51", "02-Sep-19", "Dec 1, 2019", "Sep 20, 2020", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65523478",
+        "long": "121.073398",
+        "metadata": ["College of Business Administration", "Proposed Architectural Finish for Cesar Virata School of Business’ Toilets and Miscellaneous Works", "", "Reygem Builders", "P2,504,930.05", "15-Sep-22", "Jan 13, 2023", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65668943",
+        "long": "121.0713133",
+        "metadata": ["National Engineering Center", "Proposed Roof Repairs and Miscellaneous Works for the National Engineering Center", "", "Reygem Builders", "P2,476,720.85", "10-Feb-21", "May 10, 2021", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65082054",
+        "long": "121.0708482",
+        "metadata": ["Institute of Biology", "One (1) Lot Supply and Installation of Fire Derection and Alarm System", "", "Yujo San Security System", "P2,355,800.00", "01-Apr-2025", "Jun 29, 2025", "Jul 12, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64826877",
+        "long": "121.070209",
+        "metadata": ["Institute of Environmental Science and Meteorology", "Proposed Faculty Lounge Renovations And Additional Laboratories for UP IESM", "", "J.R.C.F. CONSTRUCTION", "P2,296,542.52", "28-Dec-21", "Apr 28, 2022", "Jun 12, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65079666",
+        "long": "121.0707729",
+        "metadata": ["Institute of Biology", "Proposed Nursery of Indigenous & Endemic Plants Interior Finishing Works", "", "CHE-RISS CONSTRUCTION & TRADING", "P2,214,961.71", "23-Jun-22", "Aug 22, 2022", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65193402",
+        "long": "121.0704154",
+        "metadata": ["Kamia Residence Hall", "One (1) Lot Kamia Installation of Insect Screen", "", "Jesus Asuncion Builders", "P2,087,172.04", "21-Feb-2025", "Apr 21, 2025", "Jun 10, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64839438",
+        "long": "121.0669488",
+        "metadata": ["Chemical Engineering Building", "Various Repair And Renovation Works At the Department of Chemical Engineering Building", "", "JEG-TGB CONSTRUCTION INC.", "P1,936,026.10", "13-Jun-19", "Oct 19, 2019", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65299061",
+        "long": "121.0696272",
+        "metadata": ["College of Social Science and Philosophy", "Proposed Civil Works For CSSP Geography Roof", "", "PGM Construction and Plumbing Services", "P1,898,299.30", "18-Nov-20", "Feb 18, 2021", "Mar 27, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65209214",
+        "long": "121.0711879",
+        "metadata": ["PsycServ Office", "Construction and Renovation of PsycServ Office", "", "PGM Construction and Plumbing Services", "P1,894,591.31", "05-Mar-20", "Jul 10, 2020", "Sep 12, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64984412",
+        "long": "121.0684362",
+        "metadata": ["EEEI Complex", "Proposed Renovation Of EEEI Basement for Spice Lab and Office", "", "Reygem Builders", "P1,689,729.71", "24-Feb-20", "May 24, 2020", "Feb 8, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65793905",
+        "long": "121.0684362",
+        "metadata": ["Molave Residence Hall", "Proposed Improvement of Dormitory Water System -Molave RH", "", "Reygem Builders", "P1,642,771.89", "15-Nov-2024", "Feb 13, 2025", "Jul 31, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65646453",
+        "long": "121.0605712",
+        "metadata": ["National College of Public Adminstration and Governance", "One (1) Lot Repair of Skylight Roofing and Misc. Works", "", "MECHANICS CONS. CORP.", "P1,642,028.94", "19-Jun-23", "Aug 3, 2023", "Aug 3, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65226982",
+        "long": "121.0731254",
+        "metadata": ["College of Home Economics", "Proposed Renovation of Microbiology Laboratory for the College of Home Economics", "", "PGM Construction and Plumbing Services", "P1,488,027.03", "Aug. 27, 2021", "Nov 24, 2021", "Jan 6, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64842802",
+        "long": "121.062663",
+        "metadata": ["Kamagong Residence Hall", "Perimeter Fencing and Miscellaneous Works at Kamagong Residence Hall", "", "PGM Construction and Plumbing Services", "P1,442,606.11", "13-Feb-20", "Jun 12, 2020", "Mar 20, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65071489",
+        "long": "121.0708849",
+        "metadata": ["Institute of Biology", "Proposed Improvement of UP Biology’s Facilities-Chemical Repository and Bike Roofing", "", "E.P. Cornejo Construction", "P1,425,632.60", "11-Mar-22", "Apr 9, 2023", "Aug 30, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64926991",
+        "long": "121.0693402",
+        "metadata": ["CS Library", "Proposed Skylight Re-Roofing at College of Science", "", "Dastec Construction and Supply", "P1,395,582.68", "01-Sep-20", "Sep 1, 2020", "Jan 1, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65993743",
+        "long": "121.0728882",
+        "metadata": ["Bahay Kalinaw", "Proposed Re-Roofing and Miscellaneous Works at Ikeda Hall", "", "Reygem Builders", "P1,295,247.10", "3-Mar-22", "Jun 1, 2022", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65794366",
+        "long": "121.0676899",
+        "metadata": ["Molave Residence Hall", "One (1) Lot Construction Of Materials Recovery Facility, Perimeter Fence & Miscellaneous Works", "", "Reygem Builders", "P1,288,266.46", "11-Nov-2024", "Feb 9, 2025", "Feb 24, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65111028",
+        "long": "121.0654525",
+        "metadata": ["College of Architecture", "One (1) Lot Temporary Facade Cover at UP College of Architecture Building 3", "", "Dastec Construction and Supply", "P1,234,820.16", "7-Jun-23\n(previously 18- Nov-22 - due to site possession problem)", "07-Jul-23 (previously 18-Dec- 22)", "Oct 6, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65804498",
+        "long": "121.0685809",
+        "metadata": ["Yakal and Molave Residence Halls", "One (1) Lot Yakal and Molave Residence Hall Insect Screens", "", "Reygem Builders", "P1,132,052.27", "15-Jan-2024", "May 30, 2024", "Jul 15, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65103809",
+        "long": "121.0709726",
+        "metadata": ["Institute of Biology", "One (1) Lot Feeder Line for Research Laboratory of Institute of Biology", "", "Jesus Asuncion Builders", "P1,084,756.98", "29-Jun-23", "Sep 27, 2023", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65651331",
+        "long": "121.0618989",
+        "metadata": ["Institute for Small-Scale Industrties", "Proposed ISSI 2nd Floor to 3rd Floor Comfort Room Renovation", "", "PGM Construction and Plumbing Services", "P1,072,984.25", "01-Mar-21", "Mar 23, 2021", "May 12, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65664389",
+        "long": "121.0681342",
+        "metadata": ["Osmena Avenue", "One (1) Lot Orchestra Pit Wall Plastering Rectification", "", "E.P. Cornejo Construction", "P1,025,064.21", "03-Dec-2024", "Jan 16, 2024", "Mar 20, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.6534548",
+        "long": "121.0531474",
+        "metadata": ["Citimall", "One (1) Lot Proposed Construction of Board-Up Fence at Citimall and El Paseo", "", "Cruz-Esguerra Construction", "P990,686.40", "13-Jun-2025", "Jul 12, 2025", "Jul 27, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65709988",
+        "long": "121.0663482",
+        "metadata": ["Aldaba Hall", "Aldaba Hall Fire Escape", "", "Dastec Construction and Supply", "P888,923.70", "05-Jan-2024", "Mar 5, 2024", "Jun 5, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65805658",
+        "long": "121.0680336",
+        "metadata": ["Molave Residence Hall", "Proposed Molave Residence Hall Generator House", "", "Reygem Builders", "P711,943.15", "26-Feb-2024", "Apr 25, 2024", "May 15, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64917043",
+        "long": "121.069489",
+        "metadata": ["College of Science", "Rehabilitation of Canopies and Safety Handrails in the College Of Science Admin Building", "", "--------", "P639,027.27", "08-Mar-21", "May 7, 2021", "Aug 13, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65335077",
+        "long": "121.0668152",
+        "metadata": ["Vargas Museum", "One (1) Lot Drainage Repair and Miscellaneous Works", "", "E.P. Cornejo Construction", "P638,220.63", "21-Jun-23", "Sep 19, 2023", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64806139",
+        "long": "121.0680266",
+        "metadata": ["Department of Mining, Metallurgical, and Materials Engineering", "Proposed DMMME Soil Protection", "", "Dastec Construction and Supply", "P630,785.70", "19-Feb-2024", "Apr 18, 2024", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64839553",
+        "long": "121.0627445",
+        "metadata": ["Kamagong Residence Hall", "Proposed Miscellaneous Works at Kamagong Residence Hall", "", "PGM Construction and Plumbing Services", "P625,370.37", "03-Sep-20", "Jan 11, 2021", "May 16, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65652435",
+        "long": "121.0693585",
+        "metadata": ["Melchor Hall", "Proposed Renovation of Dean's Pantry and Toilet at Melchor Hall", "", "BN SEVEN KONSTRUKT, INC.", "P596,954.82", "18-Nov-20", "Feb 16, 2021", "Aug 3, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65075186",
+        "long": "121.0710016",
+        "metadata": ["Institute of Biology", "Proposed Wetlab Renovation for the Institute of Biology", "", "PGM Construction and Plumbing Services", "P583,138.49", "21-Feb-22", "Apr 20, 2022", "Jul 21, 2022", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65740367",
+        "long": "121.0722294",
+        "metadata": ["Bocobo Hall", "Bocobo Hall Parking & Landscape Development", "", "JUAN CARLOS CONSTRUCTION SERVICES", "P580,205.40", "04-Feb-20", "May 4, 2020", "Jan 18, 2021", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64726302",
+        "long": "121.0719496",
+        "metadata": ["DOST-ASTI", "Proposed Nursery of Indigenous and Endemic Plants Interior Painting and Tiling Works", "", "Reygem Builders", "P571,401.62", "11-Sep-20", "Oct 26, 2020", "Oct 26, 2020", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65050809",
+        "long": "121.069103",
+        "metadata": ["Marine Science Institute", "One Lot Cell Culture Laboratory Renovation", "", "Dastec Construction and Supply", "P499,304.40", "13-Jun-23", "Aug 27, 2023", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65093601",
+        "long": "121.0691683",
+        "metadata": ["Marine Science Institute", "One (1) Electrical Rewiring And Plumbing Repairs", "", "Reygem Builders", "P491,014.17", "12-Apr-2024", "May 26, 2024", "Jun 7, 2024", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65530768",
+        "long": "121.0734682",
+        "metadata": ["College of Business Administration", "Proposed Additional Power Supply for Additional ACUs at Library and Various Rooms", "", "PGM Construction and Plumbing Services", "P443,025.74", "30-Jun-22", "Aug 14, 2022", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65071784",
+        "long": "121.0716463",
+        "metadata": ["National Institute of Molecular Biology and Biotechnology", "One (1) Lot Waterproofing of Existing Concrete Roofdeck and Msicellaneous Works", "", "E.P. Cornejo Construction", "P371,056.65", "20-Jul-23", "Sep 18, 2023", "Nov 7, 2023", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.64810793",
+        "long": "121.07023",
+        "metadata": ["Institute of Environmental Science and Meteorology", "Renovation of IESM Faculty Room", "", "Reygem Builders", "P354,361.87", "15-Nov-2024", "Dec 15, 2024", "Mar 15, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65658787",
+        "long": "121.0710283",
+        "metadata": ["National Engineering Complex", "One (1) Proposed Additional Power Supply for ACU's", "", "FERMINDOZA BUILDERS AND CONSTRUCTION", "P232,045.00", "6 /14/2024", "Jul 28, 2024", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65672715",
+        "long": "121.0732342",
+        "metadata": ["Institute of Islamic Studies", "Construction of New Building UP Diliman (Institute of Islamic Studies Complex) Phase 2", "", "11-16 Construction", "P46,583,789.69", "25-Feb-2022", "Aug 24, 2022", "May 6, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65276803",
+        "long": "121.0704922",
+        "metadata": ["College of Social Science and Philosophy", "Cssp Landscape Development of Pav 4 and Llamas", "", "Jesus Asuncion Builders", "P3,673,772.10", "07-Feb-2025", "Jun 6, 2025", "Oct 4, 2025", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65069836",
+        "long": "121.0714843",
+        "metadata": ["National Institute of Molecular Biology and Biotechnology", "One (1) Lot Purchase of the Proposed Replacement of Fire Detection and Alarm System (FDAS) in NIMBB", "", "IHUDYAT Inc.", "P1,822,000.00", "25-Mar-2025", "Jun 23, 2025", "", ""]
+    }, {
+        "category": "🔹",
+        "color": "🔹",
+        "image": "🔹",
+        "lat": "14.65195889",
+        "long": "121.0704313",
+        "metadata": ["Kamia Residence Hall", "One (1) Kamia Construction of Generator House", "", "Cruz-Esguerra Construction", "P716,756.33", "13-Jun-2025", "Aug 11, 2025", "Sep 10, 2025", ""]
+    }, {
+        "category": "⭕",
+        "color": "⭕",
+        "image": "⭕",
+        "lat": "14.65899548",
+        "long": "121.0673459",
+        "metadata": ["Kagitingan Dormitory", "Design And Build Of The Proposed Construction Of A New Dormitory Building (Kagitingan Dorm)", "", "BF CORPORATION", "P189,729,344.52", "28-May-2018", "Nov 12, 2020", "Aug 3, 2024", ""]
+    }, {
+        "category": "⭕",
+        "color": "⭕",
+        "image": "⭕",
+        "lat": "14.65657829",
+        "long": "121.0721386",
+        "metadata": ["College of Law", "Proposed Renovation Of 5th Floor At Espiritu Hall", "", "WISMON CONSTRUCTION & DEVELOPMENT CORPORATION", "P11,399,715.19", "29-Nov-19", "Mar 28, 2020", "Aug 15, 2023", ""]
+    }, {
+        "category": "⭕",
+        "color": "⭕",
+        "image": "⭕",
+        "lat": "14.65940653",
+        "long": "121.0733477",
+        "metadata": ["Ilang-Ilang Residence Hall", "Renovation, Repainting And Miscellaneous Works At Ilang-Ilang Residence Hall", "", "A.E. CENTENO CONSTRUCTION", "P9,084,261.15", "18-Feb-2020", "May 18, 2020", "Dec 10, 2020", ""]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65283609",
+        "long": "121.0662463",
+        "metadata": ["College of Arts and Letters Building", "Construction of University of the Philippines (UP) Diliman College of Arts and Letters (CAL) Building, Phase 2, Diliman, Quezon City", "DPWH", "J.D. Legaspi Construction and 11-16 Construction", "P282,521,780.63", "", "", "", ""]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65271486",
+        "long": "121.0663602",
+        "metadata": ["College of Arts and Letters Building", "Construction of University of the Philippines (UP) Diliman College of Arts and Letters (CAL) Building, Phase 3, Diliman, Quezon City", "DPWH", "Floridablanca Construction & Development Corp, 11-16 Construction", "P282,477,179.69", "", "", "", ""]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65277249",
+        "long": "121.0681629",
+        "metadata": ["Faculty Center", "Construction Of Faculty Center, UP Diliman, Quezon City - Phase 1", "DPWH", "ME Sicat", "P596,988,288.96", "", "", "", "97.98%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65647747",
+        "long": "121.0604553",
+        "metadata": ["National College of Public Adminstration and Governance", "Rehabilitation of Multi-Purpose Building with Site Development (NCPAG)", "DPWH", "Aylan Construction and Trading", "P96,131,388.40", "Jun 27, 2024", "Jun 21, 2025", "Dec 18, 2025", "53.30%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65668971",
+        "long": "121.0731861",
+        "metadata": ["Institute of Islamic Studies", "Construction of New Building UP Diliman (Institute of Islamic Studies Complex) Phase 3", "DPWH", "11-16 Construction", "P94,396,032.15", "Oct 24, 2023", "Jul 15, 2024", "Mar 8, 2026", "24.07 %"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65804691",
+        "long": "121.0630706",
+        "metadata": ["College of Human Kinetics Swimming Pool and Stadium", "Swimming pool and stadium Phase 1", "DPWH", "G.F. Fabian Construction", "P84,426,710.67", "Jul 28, 2022", "Jul 13, 2023", "Jan 24, 2024", "91.92%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65279604",
+        "long": "121.0681554",
+        "metadata": ["Faculty Center", "Construction Of Faculty Center, UP Diliman, Quezon City - Phase 2", "DPWH", "ME Sicat", "P74,623,777.77", "", "", "", "91.92%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.6563135",
+        "long": "121.0605231",
+        "metadata": ["National College of Public Adminstration and Governance", "Rehabilitation of Multi-Purpose Building (NCPAG)", "DPWH", "J Simeon Construction", "P67,214,972.64", "Jun 27, 2024", "Apr 22, 2025", "Dec 19, 2025", "52.40 %"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65814705",
+        "long": "121.0630499",
+        "metadata": ["College of Human Kinetics Swimming Pool and Stadium", "Swimming pool and stadium Phase 2", "DPWH", "G.F. Fabian Construction", "P62,831,075.26", "", "May 24, 2023", "Jul 12, 2025", "78.78%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65702179",
+        "long": "121.0627797",
+        "metadata": ["School of Urban and Regional Planning", "Construction (Completion) of the School of Urban and Regional Planning", "DPWH", "Elite General Contractor and Development Corporation", "P56,726,211.01", "May 3, 2024", "Jul 31, 2024", "Apr 12, 2025", "84.97%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65655033",
+        "long": "121.060528",
+        "metadata": ["National College of Public Adminstration and Governance", "Rehabilitation of National College of Public Administration and Governance Library (Phase 1), University of the Philippines", "DPWH", "J Simeon Construction", "P48,002,511.81", "Sep 30, 2024", "Jul 27, 2025", "Mar 28, 2026", "24.45%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65665409",
+        "long": "121.062767",
+        "metadata": ["School of Urban and Regional Planning", "Construction of Multi-Purpose Building (ICURP)", "DPWH", "11-16 Construction", "P46,298,480.34", "", "", "", "100%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65651734",
+        "long": "121.0626569",
+        "metadata": ["School of Urban and Regional Planning", "Rehabilitation / Retrofitting of School of Urban and Regional Planning (SURP)", "DPWH", "FERDSTAR", "P30,013,322.53", "Sep 14, 2022", "Mar 3, 2023", "Mar 2, 2025", "100%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65631843",
+        "long": "121.060282",
+        "metadata": ["National College of Public Adminstration and Governance", "Rehabilitation of National College of Public Administration and Governance Library, University of the Philippines", "DPWH", "Aylan Construction and Trading", "P28,826,492.61", "Sep 30, 2024", "Jul 27, 2025", "Mar 28, 2026", "22.30%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65961875",
+        "long": "121.0635069",
+        "metadata": ["College of Human Kinetics Fencing Hall", "College of Human Kinetics Construction of Multi-purpose Building (CHK Fencing Hall)", "DPWH", "MCP Enterprises and General Contractor Inc.", "P28,805,902.07", "Jul 29, 2024", "Mar 26, 2025", "Jul 2, 2025", "95%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65637597",
+        "long": "121.062732",
+        "metadata": ["School of Urban and Regional Planning", "Rehabilitation / Retrofitting of School of Urban and Regional Planning (SURP) (Phase II)", "DPWH", "FERDSTAR", "P23,518,557.56", "Nov 26, 2024", "Apr 24, 2025", "Jan 25, 2026", "49.51%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65884512",
+        "long": "121.0642631",
+        "metadata": ["UP Vanguard Building", "Completion/Improvement of the UP Vanguard Building", "DPWH", "I.M. Construction Corporation", "P65,525,082.50", "21-Nov-2023", "Nov 24, 2024", "Jan 13, 2025", "97.19%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65878637",
+        "long": "121.0690821",
+        "metadata": ["Kalayan Residence Hall", "Proposed Kalayaan Residence Hall Electrical Upgrade and Miscellaneous Works", "UP", "YZK Builders", "P40,000,103.02", "Aug 28, 2025", "Aug 23, 2026", "", "0.69%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65651322",
+        "long": "121.069345",
+        "metadata": ["Asbestos-Clearing Project", "One(1) Lot Emergency Procurement of Service for Dismantling, Transport, Treatment and Disposal of Asbestos- Containing Materials (ACMs) in Eight (8) UP Diliman Buildings", "UP", "Envirocare Mgt. Precision Inc.", "P37,356,500.00", "Aug 18, 2025", "Dec 17, 2025", "", "82.50%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65335401",
+        "long": "121.0698821",
+        "metadata": ["Palma Hall", "Upgrading of Classroom in Palma Phase 2", "UP", "MDEC Corporation", "P33,139,714.90", "Jun 5, 2024", "Mar 31, 2025", "Nov 21, 2025", "69.30%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65704654",
+        "long": "121.0721254",
+        "metadata": ["Bocobo Hall", "Proposed Renovation of 1st Floor Bocobo Hall", "UP", "SJAP Construction Corporation", "P28,226,345.38", "Aug 18, 2025", "Jan 15, 2026", "Feb 9, 2026", "3.40%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.6527499",
+        "long": "121.0712173",
+        "metadata": ["School of Library and Information Studies", "Renovation of the UP School of Library and Information Studies - Phase 3", "UP", "SJAP Construction Corporation", "P27,250,341.33", "Aug 18, 2025", "Apr 15, 2026", "May 7, 2026", "3.78%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65498174",
+        "long": "121.0705883",
+        "metadata": ["Main Library Plaza", "One (1) lot Completion of the Main Library Plaza and Miscellaneous Works", "UP", "MDEC Corporation", "P26,666,694.41", "Jun 26, 2024", "Dec 24, 2024", "Sep 20, 2025", "100%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65086611",
+        "long": "121.0729808",
+        "metadata": ["Institute of Chemistry", "ICHEM Research Building Reroofing Work and other Miscellaneous Works", "UP", "ALBIT Construction", "P21,972,496.14", "", "", "", ""]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65209366",
+        "long": "121.0691053",
+        "metadata": ["National Science Research Institute", "PROPOSED CONSTRUCTION OF NEW NSRI LABORATORY BUILDING", "UP", "ACS Development and Property Managers Inc.", "P15,213,111.74", "Feb 20, 2018", "Oct 23, 2018", "May 28, 2024", "93.85%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65273527",
+        "long": "121.0641869",
+        "metadata": ["Coral Building", "Renovation of Coral Building", "UP", "Reygem Builders", "P15,116,110.65", "Aug 18, 2025", "Apr 15, 2026", "", "24.79%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65670032",
+        "long": "121.0658968",
+        "metadata": ["University Theater", "One (1) Lot Electrical System Upgrading of the University Theater", "UP", "MDEC Corporation", "P11,997,789.89", "Jul 15, 2023", "Jul 7, 2024", "Oct 31, 2025", "99.50%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.64974558",
+        "long": "121.0706828",
+        "metadata": ["College of Science Adminstration Building", "Proposed Renovation of Fourth Floor and Construction of Roofing at Roof Deck in College of Science Administration Building", "UP", "Wilfredo M. David Builders & Construction", "P7,883,212.15", "Jul 29, 2025", "Apr 25, 2026", "", "22.56%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65169592",
+        "long": "121.0678248",
+        "metadata": ["National Institute for Science and Mathematics Education Development", "Proposed Roof Deck Waterproofing of NISMED Hostel and STTC Building", "UP", "Goyo and Marnie Construction Services", "P6,958,748.39", "Mar 27, 2025", "Jun 25, 2025", "Aug 2, 2025", "9.68%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.64853948",
+        "long": "121.0720109",
+        "metadata": ["Institute of Mathematics", "One (1) Lot Re-roofing and Waterproofing Works for the Institute of Mathematics Building Annex", "UP", "Goyo and Marnie Construction Services", "P5,286,262.72", "Mar 28, 2025", "Jul 26, 2025", "", "13.12%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.64832346",
+        "long": "121.0669297",
+        "metadata": ["Chemical Engineering Building", "Renovation of Chemical Engineering Building", "UP", "Goyo and Marnie Construction Services", "P5,008,034.68", "May 7, 2024", "Sep 3, 2024", "May 3, 2025", "97.94%"]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.64865253",
+        "long": "121.0681692",
+        "metadata": ["College of Engineering Library Learning Commons", "One (1) Lot College of Engineering Library Learning Commons Landscaping / Site Development and Exterior Wall Repainting Works", "UP", "Goyo and Marnie Construction Services", "P4,898,527.03", "Mar 29, 2025", "Jul 26, 2025", "", "9.48%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65079759",
+        "long": "121.0731977",
+        "metadata": ["Institute of Chemistry", "Construction of Chemical Repository at Institute of Chemistry, College of Science", "UP", "Jesus Asuncion Builders", "P4,527,212.59", "", "", "", ""]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.6522408",
+        "long": "121.0634283",
+        "metadata": ["Supply, Procurement, and Management Office", "One (1) Lot Improvement/ Renovation of SPMO Warehouse", "UP", "New TBP Construction and Development Corporation", "P4,354,648.98", "Aug 1, 2025", "Nov 29, 2025", "Jan 27, 2025", "0.15%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65339497",
+        "long": "121.0713483",
+        "metadata": ["College of Social Science and Philosophy", "Renovation of Research Laboratories of CSSP - Department of Psychology", "UP", "E.P. Cornejo Construction", "P3,298,418.01", "Oct 14, 2025", "Jan 11, 2026", "", ""]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65677474",
+        "long": "121.0660448",
+        "metadata": ["Villamor Hall", "One (1) lot Proposed Waterproofing of Brick Wall & Miscellaneous Works at Villamar Hall", "UP", "Atlasprimus Construction Services", "P3,200,000.00", "Aug 27, 2025", "Nov 25, 2025", "", "4.68%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65739498",
+        "long": "121.0666036",
+        "metadata": ["Washington SyCip Garden", "Proposed Improvements on the Washington SyCip Garden of Native Trees", "UP", "E.P. Cornejo Construction", "P3,086,189.64", "Aug 22, 2025", "Dec 20, 2025", "Jan 18, 2026", "13.24%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65295724",
+        "long": "121.0734719",
+        "metadata": ["UP Integrated School", "UPIS 7-12 Academic Building Structural Assessment and Retrofitting Design", "UP", "VNR Villaseñor & Associates", "P2,126,880.00", "Sep 16, 2025", "Jan 14, 2026", "", ""]
+    }, {
+        "category": "🟠",
+        "color": "🟠",
+        "image": "🟠",
+        "lat": "14.65050278",
+        "long": "121.0726021",
+        "metadata": ["National Science Complex", "Infrastructure and construction project for the Retrofitting of the College of Science - National Science Complex Street Lights", "UP", "Nikki's Multi Concepts and Construction Services Inc.", "P1,631,099.00", "Jun 20, 2025", "Oct 18, 2025", "Nov 2, 2025", "90.15%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.652279963940321,",
+        "long": "121.0717781",
+        "metadata": ["College of Home Economics", "CHE CIDL - Proposed Re-Roofing and Replacement of Roof Framing and Ceiling", "UP", "532 Builders Corporation", "P1,536,854.75", "", "", "", "29.67%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65189236986246,",
+        "long": "121.0721709",
+        "metadata": ["College of Home Economics", "One (1) lot Proposed Waterproofing and Ceiling Repair of the College of Home Economics Gusali 2", "UP", "Atlasprimus Construction Services", "P1,300,000.00", "Aug 7, 2025", "", "", "98.85%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.65084150559738,",
+        "long": "121.0709306",
+        "metadata": ["College of Home Economics", "One (1) Lot Supply and Installation of Corridor Canopy", "UP", "Dastec Construction and Supply", "P420,640.00", "Aug 5, 2025", "Dec 2, 2025", "", "51.68%"]
+    }, {
+        "category": "🟢",
+        "color": "🟢",
+        "image": "🟢",
+        "lat": "14.6493134",
+        "long": "121.0658883",
+        "metadata": ["Energy and Environmental Building", "Construction of Electrical Service Entrance, Cable Laying from LVSG to Main Bldg. and Miscellaneous Works (Energy and Environmental Bldg.", "", "Ayzariz Corporation", "P7,361,079.27", "", "", "", ""]
+    }, {
+        "category": "⚫",
+        "color": "⚫",
+        "image": "⚫",
+        "lat": "14.65236372",
+        "long": "121.0641455",
+        "metadata": ["UP Resilience Institute", "Funding Requirement for the Resilience Institute, UP Diliman, Quezon City", "UP", "MRB II Construction Corporation", "P48,829,014.84", "", "", "", ""]
+    }, {
+        "category": "🟥",
+        "color": "🟥",
+        "image": "🟥",
+        "lat": "14.65820571801697,",
+        "long": "121.0632005",
+        "metadata": ["College of Human Kinetics Swimming Pool and Stadium", "Proposed Construction of the UP Diliman Swimming Pool and Stadium Phase 3", "UP", "MDEC Corporation", "P26,734,152.98", "01-Jul-2025", "Dec 28, 2025", "", ""]
+    }, {
+        "category": "🟥",
+        "color": "🟥",
+        "image": "🟥",
+        "lat": "14.65191154",
+        "long": "121.0734067",
+        "metadata": ["College of Home Economics", "One (1) lot Proposed Renovation and Repair of the Microbiology Teaching Laboratory (FNL 117) Roofing, Ceiling and Other Areas", "UP", "E.P. Cornejo Construction", "P747,012.40", "16-Jun-2025", "Aug 15, 2025", "", ""]
+    }, {
+        "category": "🔴",
+        "color": "🔴",
+        "image": "🔴",
+        "lat": "14.65485281",
+        "long": "121.0704792",
+        "metadata": ["Main Library Plaza", "Design And Build Of The Proposed University Of The Philippines Main Library Plaza And Miscellaneous Works", "", "GOLDEN DEER ENTERPRISES", "P36,007,190.39", "31-Jan-18", "Nov 27, 2018", "May 31, 2021", "46.70%"]
+    }, {
+        "category": "🔴",
+        "color": "🔴",
+        "image": "🔴",
+        "lat": "14.64719662",
+        "long": "121.0719521",
+        "metadata": ["Institute of Biology / DOST-ASTI", "Proposed Construction Of Nursery Of Indigenous And Endemic Plants", "", "KB Konstrak Bilding Solusyons", "P30,798,673.02", "08-Feb-18", "Oct 6, 2018", "Mar 14, 2020", "93.00%"]
+    }, {
+        "category": "🔴",
+        "color": "🔴",
+        "image": "🔴",
+        "lat": "14.6566347",
+        "long": "121.0665731",
+        "metadata": ["UP Carillon Tower", "Proposed Rehabilitation Of The Carillon Tower From UP Theater Complex", "", "PGM Construction and Plumbing Services", "P7,925,488.58", "21-Feb-22", "Aug 20, 2022", "", "54.00%"]
+    }, {
+        "category": "🔴",
+        "color": "🔴",
+        "image": "🔴",
+        "lat": "",
+        "long": "",
+        "metadata": ["Marine Science Institute", "Proposed Fencing Of The UP Property, Marine Science Institute", "", "TRIJOHN BUILDERS", "P3,028,044.28", "26-Jan-17", "Jul 25, 2017", "Apr 29, 2019", "99.00%"]
+    }, {
+        "category": "🔴",
+        "color": "🔴",
+        "image": "🔴",
+        "lat": "14.6506686",
+        "long": "121.0707929",
+        "metadata": ["Institute of Biology", "Proposed Urban Farming Lab Interior Renovation", "", "KING EIGHT BUILDERS AND SUPPLY", "P958,960.67", "21-Dec-20", "Mar 21, 2021", "", "0.00%"]
+    }, {
+        "category": "⚫",
+        "color": "⚫",
+        "image": "⚫",
+        "lat": "14.65492723",
+        "long": "121.0709843",
+        "metadata": ["Main Library", "Rehabilitation, Renovation, and Modernization of the Gonzales Hall, University Library, UP Diliman", "", "M.E. Sicat Corporation, Inc. & Floridablanca Construction and Development Corporation", "P401,888,888.88", "", "", "", ""]
+    }],
+    "regions": [],
+    "regions_map": []
+}

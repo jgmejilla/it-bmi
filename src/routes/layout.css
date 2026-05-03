@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-up-maroon: #7B1113;
+  --color-up-forest: #014421;
+  --color-up-gold: #F3AA2C;
+
+  --font-serif: "Radley", serif;
+  --font-sans: "Carlito", sans-serif;
+  --font-mono: "Fira Code", monospace;
+}
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
